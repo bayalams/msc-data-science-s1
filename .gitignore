@@ -1,0 +1,9 @@
+# Ignore everything
+*
+
+# Allow the directory structure needed
+!.gitignore
+!02__ds__data_understanding/
+!02__ds__data_understanding/ds_data_understading_data_preparation.ipynb
+!02__ds__data_understanding/01__ds__data_understanding_CompetitorAnalysis.ipynb
+!02__ds__data_understanding/01__ds__data_understanding_EuropeTop100Attractions_ENG_20190101_20210821 (1).ipynb
